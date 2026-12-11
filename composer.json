@@ -1,29 +1,26 @@
 {
     "name": "laravel/laravel",
     "description": "The Laravel Framework.",
-    "keywords": ["framework", "laravel"],
+    "keywords": [
+        "framework",
+        "laravel"
+    ],
     "license": "MIT",
     "type": "project",
     "require": {
-        "php": "^8.0",
-        "fideloper/proxy": "^4.0",
-        "guzzlehttp/guzzle": "^7.0.1",
-	"facade/ignition": "^2.3.6",
-        "laravel/framework": "^8.0",
-	"symfony/mailer": "^6.0",
- 	"symfony/var-dumper": "^5.0",
-        "nunomaduro/collision": "^5.0",
-	"laravel/ui": "^3.0",
-        "phpunit/phpunit": "^9.0",
-        "predis/predis": "^1.1"
+        "php": "^8.2",
+        "guzzlehttp/guzzle": "^7.2",
+        "laravel/framework": "^10.0",
+        "laravel/ui": "^4.0",
+        "predis/predis": "^2.0",
+        "symfony/mailer": "^6.2"
     },
     "require-dev": {
-        "beyondcode/laravel-dump-server": "^1.0",
-        "filp/whoops": "^2.0",
-        "fzaninotto/faker": "^1.4",
-        "mockery/mockery": "^1.0",
-        "nunomaduro/collision": "^5.0",
-        "phpunit/phpunit": "^9.0",
+        "fakerphp/faker": "^1.9.1",
+        "mockery/mockery": "^1.4.4",
+        "nunomaduro/collision": "^7.0",
+        "phpunit/phpunit": "^10.1",
+        "spatie/laravel-ignition": "^2.0",
         "squizlabs/php_codesniffer": "^3.5"
     },
     "autoload": {
@@ -42,8 +39,7 @@
     },
     "extra": {
         "laravel": {
-            "dont-discover": [
-            ]
+            "dont-discover": []
         }
     },
     "scripts": {
@@ -60,9 +56,12 @@
     },
     "config": {
         "preferred-install": "dist",
+        "platform": {
+            "php": "8.2.0"
+        },
         "sort-packages": true,
         "optimize-autoloader": true
     },
-    "minimum-stability": "dev",
+    "minimum-stability": "stable",
     "prefer-stable": true
 }
