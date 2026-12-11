@@ -12,4 +12,17 @@ const mix = require('laravel-mix');
  */
 
 mix.js('resources/js/app.js', 'public/js')
-   .sass('resources/sass/app.scss', 'public/css');
+   .sass('resources/sass/app.scss', 'public/css')
+   .options({
+       uglify: {
+           minify(file, sourceMap) {
+               const options = { output: { comments: false } };
+
+               if (sourceMap) {
+                   options.sourceMap = { content: sourceMap };
+               }
+
+               return require('uglify-js').minify(file, options);
+           }
+       }
+   });
