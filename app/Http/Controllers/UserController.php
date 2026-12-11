@@ -95,10 +95,7 @@ class UserController extends Controller
                 return back()->with('status', "Passwords did not match!");
             }
 
-            $save['password'] = bcrypt($save['password']);
-            unset($save['original_password']);
-            unset($save['password2']);
-            $user->update($save);
+            $user->update(['password' => bcrypt($save['password'])]);
             return back()->with('status', "Passwords updated!");
         }
         return back()->with('status', "Passwords were empty!");
